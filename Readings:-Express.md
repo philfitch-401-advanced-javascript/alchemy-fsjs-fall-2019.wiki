@@ -1,0 +1,1 @@
+### Middleware are functions that take req and res objects between app and server, and do some work before either handing them along or ending the cycle.
