@@ -1,0 +1,3 @@
+The Express app object has methods corresponding to the HTTP methods with which you can specify callback functions, or 'handlers'. In addition to the HTTP methods, app also offers app.all for any request, and app.use for middleware. These callbacks can be chained together by passing next in the argument and calling next() within the function.
+
+With express.Router you can make a route handler module and plug it into your app.
