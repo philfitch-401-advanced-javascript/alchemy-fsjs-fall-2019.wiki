@@ -1,0 +1,1 @@
+These readings are too heady and may be interesting later, but as for now I can't get much out of them.
