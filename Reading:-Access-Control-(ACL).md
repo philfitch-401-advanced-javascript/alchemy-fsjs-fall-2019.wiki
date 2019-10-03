@@ -1,0 +1,1 @@
+RBAC seems a little obvious. I suppose it would have to be 'theorized' out, but wouldn't it be the default? Isn't it basically the 'need-to-know' basis that pre-existed computerized information systems?
