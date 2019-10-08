@@ -1,0 +1,1 @@
+Aggragation pipelines are used to manipulate and shape the data you have into the form you need for your application. Compass has a pipeline builder feature that makes building your pipeline a lot easier.
