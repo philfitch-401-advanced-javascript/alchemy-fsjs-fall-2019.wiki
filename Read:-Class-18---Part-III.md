@@ -1,0 +1,1 @@
+Both of these links are to the same page, but it lays out namespaces and rooms nicely. I'm wondering do the socket.io-redis and socket.io-emitter require additional npm installs, or do they come with socket.io?
