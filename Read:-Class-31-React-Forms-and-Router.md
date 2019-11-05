@@ -1,0 +1,1 @@
+The blog/tutorial is difficult to read. The reacttraining.com article is a little better. But really the README for today's lecture was most helpful.
